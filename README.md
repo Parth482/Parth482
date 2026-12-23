@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  Building scalable apps, exploring new technologies, and turning ideas into real products. Based in Gujarat, India. 🌍
+  Building scalable apps, exploring new technologies, and turning ideas into real products.
 </p>
 
 <p align="center">
